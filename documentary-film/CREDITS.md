@@ -1,6 +1,7 @@
 # Credits and use
 
-**Documentary Film Kit and Harbor Notebook**  
+**Documentary Film Kit and Harbor Notebook**
+
 Created by **Ernest Bey and Unparalleled Source**.
 
 The portable production workflow, the public field study *Reading the tide*, its illustrated thumbnail, storyboard, picture review, soundtrack and delivery examples are presented by Ernest Bey and Unparalleled Source. The final film also carries the credit on screen and in its MP4 artist metadata.

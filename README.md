@@ -6,7 +6,8 @@
 
 [![Reading the tide. An illustrated lighthouse and a setting sun above an engraved sea.](showcase/poster.jpg)](https://bigper4mer.github.io/documentary-film-kit/)
 
-**Reading the tide** · 21 seconds · 720p · Stereo  
+**Reading the tide** · 21 seconds · 720p · Stereo
+
 Watch a tide rise four graduations on a harbor staff. At the final reading, the camera holds long enough to count them. The picture carries the explanation. Original synthesized music and surf accompany the cut. [Download the MP4](https://github.com/Bigper4mer/documentary-film-kit/releases/download/v1.0.0/reading-the-tide.mp4)
 
 ## Install and start a film
@@ -21,17 +22,20 @@ The skill coordinates the editing and media tools available in your environment.
 
 ## Inside the review room
 
-**1 · Storyboard**  
+**1 · Storyboard**
+
 Does the sequence teach one observable action? Start wide to establish the harbor, move to the gauge and hold on the mark the viewer should read.
 
 ![Three original pencil-style boards for the harbor, rising water and held reading.](showcase/storyboard.jpg)
 
-**2 · Picture and motion**  
+**2 · Picture and motion**
+
 At five seconds the surface meets 2.0 m. Halfway through the rise it crosses 2.2 m. It settles at 2.4 m. Compare the pointer with the tick marks while the labels remain still.
 
 ![Timed frames at five, seven and a half, and ten seconds showing the rising measurement.](showcase/picture-review.jpg)
 
-**3 · Mix and delivery**  
+**3 · Mix and delivery**
+
 Listen for the higher note as the level settles. The final chord decays under the credit card. The strip below shows the waveform of the original mix. [Play the finished sequence](https://bigper4mer.github.io/documentary-film-kit/#film).
 
 ![Three final frames and the stereo mix's left-channel peak envelope.](showcase/mix-review.jpg)
