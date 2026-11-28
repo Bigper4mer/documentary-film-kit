@@ -1,0 +1,4 @@
+interface:
+  display_name: "Documentary Film"
+  short_description: "Make a short explainer with your own footage and voice."
+  default_prompt: "Use $documentary-film to turn my topic and supplied media into a storyboard and a locally delivered short film."
