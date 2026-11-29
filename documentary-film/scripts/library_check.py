@@ -30,6 +30,12 @@ def main():
     parser.add_argument("--skills-root", action="append", type=Path, default=[])
     args = parser.parse_args()
     total = verify()
+    casebook = ROOT / "casebook"
+    if (casebook / "files.json").is_file():
+        for name, expected in json.loads((casebook / "files.json").read_text()).items():
+            asset = casebook / name
+            if not asset.is_file() or digest(asset) != expected:
+                raise SystemExit("Missing or changed private casebook file: " + name)
     codex = Path(os.environ.get("CODEX_HOME", Path.home() / ".codex"))
     roots = [ROOT / "casebook/skills", codex / "skills", Path.home() / ".agents/skills",
              Path.cwd() / ".agents/skills", *args.skills_root]
