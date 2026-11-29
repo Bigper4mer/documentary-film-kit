@@ -1,0 +1,5 @@
+FIRST PROMPT: Apply PerfectChart to my chart or workbook. Verify the denominator and period, then produce one lead chart, a 30-second talk track, a decision request, and a reconciliation appendix. If evidence is incomplete, state the gap and the smallest next test.
+
+HYPOTHETICAL EXAMPLE: Main supplier on-time delivery fell from 95 of 100 May orders to 83 of 100 June orders, down 12 percentage points. Show two zero-baseline bars with count labels, one decision accent and a 95% target. A carrier change preceded the decline but is not proof; reconcile dispatch and receiving timestamps. Ask the purchasing lead to pilot 10 noncritical orders with an alternate over four weeks, compare time and delivered cost, and keep core volume unchanged. Ten orders are directional only. 
+
+CHECKS: Can a reviewer reproduce the metric, dates and exclusions? Are comparisons fair? Was contrary evidence retained? Is the cause proven or explicitly a hypothesis? Is the ask proportionate?

@@ -1,0 +1,4 @@
+interface:
+  display_name: "GSAP Ad Studio"
+  short_description: "Build a launch ad from any brand or product"
+  default_prompt: "Use $gsap-ad-studio to turn this product or brand into a launch ad, starting with the buyer concern and a timed storyboard."

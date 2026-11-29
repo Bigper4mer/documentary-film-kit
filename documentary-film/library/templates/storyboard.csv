@@ -1,0 +1,5 @@
+shot,in_frame,out_frame_exclusive,fps,spoken_or_screen_words,viewer_question,visual_action,source_or_rights,review
+opening,0,120,24,Reading the tide.,Where should I look?,Establish harbor and staff,Original example,Check title at phone size
+rise,120,240,24,Follow the waterline.,How big is one graduation?,Reveal one tenth of a metre per tick,Illustrative scale,Keep labels stationary
+reading,240,408,24,Read across.,What is the reading?,Hold 2.4 m with pointer on the fourth short mark,Illustrative scale,Count the marks at final zoom
+credits,408,504,24,Ernest Bey and Unparalleled Source,Who created the field study?,Hold the closing credit,Original example,Allow the last note to decay

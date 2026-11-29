@@ -1,0 +1,361 @@
+[
+  {
+    "name": "brainstorming",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Superpowers 7.0.1",
+    "delivery": "bundled",
+    "resource": "skills/brainstorming/SKILL.md",
+    "local_entrypoint_sha256": "e14914605f640e0841758e45d0ab2a53243b59b921f929e47921c99668f2e61d"
+  },
+  {
+    "name": "writing-plans",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Superpowers 7.0.1",
+    "delivery": "bundled",
+    "resource": "skills/writing-plans/SKILL.md",
+    "local_entrypoint_sha256": "272e1af349f5062c28dc282b3e21b220d58d683a7314a10c455b7432ec91d845"
+  },
+  {
+    "name": "executing-plans",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Superpowers 7.0.1",
+    "delivery": "bundled",
+    "resource": "skills/executing-plans/SKILL.md"
+  },
+  {
+    "name": "sales-field-guide",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "prompts/refinements.md",
+    "local_entrypoint_sha256": "a88c0c3b594a4070e5b6fed215a8d5f913a8530376d9aa6a20076356e93d08a1"
+  },
+  {
+    "name": "marketing-demand-system",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "prompts/refinements.md",
+    "local_entrypoint_sha256": "1ec11cb1fea1b225174528e9ffa1dfaf2c945e38a4b7ee5ccc177589ba015f56"
+  },
+  {
+    "name": "creative-media-router",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "prompts/refinements.md",
+    "local_entrypoint_sha256": "3d360eadf853ee9c2d16ea859e4144d0bea854897ed8216670b40c92dffce4f7"
+  },
+  {
+    "name": "unps-hook-builder",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "prompts/refinements.md",
+    "local_entrypoint_sha256": "be56e5b0337c804f8cb180a3397b1dde7919a196893a0d43d64a8e625578aff0"
+  },
+  {
+    "name": "strict-human-output",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "No AI Slop 1.0.1",
+    "delivery": "bundled",
+    "resource": "skills/strict-human-output/SKILL.md"
+  },
+  {
+    "name": "slop-quality-gate",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "No AI Slop 1.0.1",
+    "delivery": "bundled",
+    "resource": "skills/slop-quality-gate/SKILL.md"
+  },
+  {
+    "name": "ai-storyboard-director",
+    "phase": "board and design",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "templates/storyboard.csv",
+    "local_entrypoint_sha256": "c8c576213f44833bb649f63e24063be02b38b8ccfbe4791aff8a5fe40b3fd471"
+  },
+  {
+    "name": "motion-director",
+    "phase": "board and design",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "templates/storyboard.csv",
+    "local_entrypoint_sha256": "aed93e10f952bd13e940585c997ff02ac7a2ae4a7884b9fdcbc379ee93fec7a5"
+  },
+  {
+    "name": "design-taste-frontend",
+    "phase": "board and design",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "templates/storyboard.csv",
+    "local_entrypoint_sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89"
+  },
+  {
+    "name": "advanced-web-design",
+    "phase": "board and design",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "templates/storyboard.csv",
+    "local_entrypoint_sha256": "26d90fc573fddc4a86f8271c85a7ccbaed5061a259843efb5e90a057bb54d7c3"
+  },
+  {
+    "name": "epic-design",
+    "phase": "board and design",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "templates/storyboard.csv",
+    "local_entrypoint_sha256": "0f6bebb87178351a94a2371f0995085696b87708a623b0ee212940d38a55e8dd"
+  },
+  {
+    "name": "vox-documentaries",
+    "phase": "board and design",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "templates/storyboard.csv",
+    "local_entrypoint_sha256": "c348f128ef3b9ab34a6efe06a4653408dcb42ef339bd726af5cf467862c35d6f"
+  },
+  {
+    "name": "vox-style-editing",
+    "phase": "board and design",
+    "evidence": "Referenced during production skill discovery.",
+    "source": "Historical editing guidance; exact local entrypoint unavailable",
+    "delivery": "external",
+    "resource": "templates/storyboard.csv"
+  },
+  {
+    "name": "gsap-performance",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "https://github.com/greensock/gsap-skills",
+    "delivery": "bundled",
+    "resource": "skills/gsap-performance/SKILL.md",
+    "local_entrypoint_sha256": "cb5408d6fba707aabcbfe3320317a14c1f8fca6070074e5261047930f50d441e"
+  },
+  {
+    "name": "gsap-timeline",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "https://github.com/greensock/gsap-skills",
+    "delivery": "bundled",
+    "resource": "skills/gsap-timeline/SKILL.md",
+    "local_entrypoint_sha256": "1a8b0f39cc4be3ed3d834b89672e4ae2f151b901dc3450bebf10bbc45379fe02"
+  },
+  {
+    "name": "gsap-ad-studio",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "bundled",
+    "resource": "skills/gsap-ad-studio/SKILL.md",
+    "local_entrypoint_sha256": "1c226f88e0140bd309d65572c8b64bb190265c8f3cdf7083a1d7d8cc8e73a206"
+  },
+  {
+    "name": "unps-gsap-video",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Private UNPS production host",
+    "delivery": "external",
+    "resource": "templates/chart.csv",
+    "local_entrypoint_sha256": "a94ba83178553061a26d76e544538c3b6b753a6f381cf1a82a93b6c77fe3ea07"
+  },
+  {
+    "name": "perfectchart",
+    "phase": "charts and motion",
+    "evidence": "Project instructions recovered; packaged adaptation with original worked example.",
+    "source": "Project or host skill library",
+    "delivery": "bundled",
+    "resource": "skills/perfectchart/SKILL.md"
+  },
+  {
+    "name": "visualize-data",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Data Analytics plugin",
+    "delivery": "external",
+    "resource": "templates/chart.csv"
+  },
+  {
+    "name": "kaz-map-animation",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Owner-authorized installation required; the engine and instructions carry an all-rights-reserved notice",
+    "delivery": "external",
+    "resource": "templates/chart.csv",
+    "local_entrypoint_sha256": "82ec47da4f8c8c1ad9ecd8c7a47b5c38fbff56c4cf84f5356fac81979ee84525"
+  },
+  {
+    "name": "lemo-opuscar",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "https://github.com/lemomo-ai/lemo-opuscar",
+    "delivery": "external",
+    "resource": "templates/chart.csv",
+    "local_entrypoint_sha256": "17c2f1c2a337becf28ec1e23eec46b42a6f0ffa2691b40d8b97b35d043b79f65"
+  },
+  {
+    "name": "opus-motion",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "https://github.com/GovinduSasanka/opus-motion-library",
+    "delivery": "bundled",
+    "resource": "skills/opus-motion/SKILL.md",
+    "local_entrypoint_sha256": "a1e6b2d0b353cf6650b38adfa0653d9a4db29fdb0260f7d6b2f56b72a2a4bf2e"
+  },
+  {
+    "name": "motion-graphics-pro",
+    "phase": "charts and motion",
+    "evidence": "Referenced during production skill discovery.",
+    "source": "Historical motion guidance; exact local entrypoint unavailable",
+    "delivery": "external",
+    "resource": "templates/chart.csv"
+  },
+  {
+    "name": "3d-modeling-blender",
+    "phase": "charts and motion",
+    "evidence": "Blender requested in production plan; installed skill invocation unconfirmed.",
+    "source": "Blender production host",
+    "delivery": "external",
+    "resource": "templates/chart.csv",
+    "local_entrypoint_sha256": "8d4452c6a6fb855ad4701b2d62f2aa24dd6f05d33dcac3f20ba0399eaa9a6f94"
+  },
+  {
+    "name": "imagegen",
+    "phase": "generation and mix",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Codex system skill",
+    "delivery": "bundled",
+    "resource": "skills/imagegen/SKILL.md",
+    "local_entrypoint_sha256": "04d9734795165108689639b5b2e4013af8526746f0a64ca2f3fba18c38765d0e"
+  },
+  {
+    "name": "lovart-api",
+    "phase": "generation and mix",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "https://github.com/lovartai/lovart-skill",
+    "delivery": "external",
+    "resource": "templates/shot-handoff.md",
+    "local_entrypoint_sha256": "3b9f7b20f68cd380be6d0d620e73eba612cc0ce61fff068efd581fbaf5b8c66e"
+  },
+  {
+    "name": "audio-engineering",
+    "phase": "generation and mix",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "templates/shot-handoff.md",
+    "local_entrypoint_sha256": "e9c842fd0fc0c60ebf21cc22225da078cae2681cdf411f619d00b246143a9ae4"
+  },
+  {
+    "name": "unparalleled-source-video-production",
+    "phase": "production and release",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Private UNPS production host",
+    "delivery": "external",
+    "resource": "templates/review.csv",
+    "local_entrypoint_sha256": "1a0eacfe75c1320d7412820628b60e744d11c286664ee271c193e999ab6b809c"
+  },
+  {
+    "name": "unparalleled-source-thumbnails",
+    "phase": "production and release",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Private UNPS production host",
+    "delivery": "external",
+    "resource": "templates/review.csv",
+    "local_entrypoint_sha256": "d4c7cc9cfb043ee5b15041ecb399977a0519c2626d1bf88debe9154d5c7cf604"
+  },
+  {
+    "name": "vidiq-packaging-studio",
+    "phase": "production and release",
+    "evidence": "vidIQ scoring observed; this named adapter is an alternate entry point.",
+    "source": "vidIQ plugin",
+    "delivery": "external",
+    "resource": "templates/review.csv"
+  },
+  {
+    "name": "chrome",
+    "phase": "production and release",
+    "evidence": "Authenticated browser integration used during release.",
+    "source": "Chrome plugin",
+    "delivery": "external",
+    "resource": "templates/review.csv"
+  },
+  {
+    "name": "documentary-film",
+    "phase": "production and release",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "entrypoint",
+    "resource": "../SKILL.md",
+    "local_entrypoint_sha256": "fbc22be67dff43121b1ccb4ff5434419604c16c92e46de2f7cadc7edba5bee65"
+  },
+  {
+    "name": "unps-documentary-film",
+    "phase": "production and release",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Private UNPS edition",
+    "delivery": "external",
+    "resource": "templates/review.csv",
+    "local_entrypoint_sha256": "9c8cdd5c808a1fcc07145287b596cb9f9248679cefce55f06ca58b5d40355c4d"
+  },
+  {
+    "name": "to-spec",
+    "phase": "spec and maintenance",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "https://github.com/mattpocock/skills",
+    "delivery": "bundled",
+    "resource": "skills/to-spec/SKILL.md",
+    "local_entrypoint_sha256": "43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088"
+  },
+  {
+    "name": "implement-spec",
+    "phase": "spec and maintenance",
+    "evidence": "Inventoried companion to the specification.",
+    "source": "https://github.com/mattpocock/skills",
+    "delivery": "bundled",
+    "resource": "skills/implement-spec/SKILL.md",
+    "local_entrypoint_sha256": "f703b5f41df9c2202e19540d203e0d5fc32613572a838a070136cc22e712b129"
+  },
+  {
+    "name": "skill-creator",
+    "phase": "spec and maintenance",
+    "evidence": "Used for packaging and validation.",
+    "source": "Codex system skill",
+    "delivery": "bundled",
+    "resource": "skills/skill-creator/SKILL.md",
+    "local_entrypoint_sha256": "6656e54755638e8efcf275a472b9672eaa8a9a1b9e59dc210e275b03b59e1e66"
+  },
+  {
+    "name": "codex-coordinator",
+    "phase": "spec and maintenance",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Codex Coordinator plugin",
+    "delivery": "external",
+    "resource": "../references/production.md"
+  },
+  {
+    "name": "ponytail",
+    "phase": "spec and maintenance",
+    "evidence": "Consulted during planning and maintenance; optional for film production.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "../references/production.md",
+    "local_entrypoint_sha256": "1316a2f3f95741d2300b116fe0c2d81ce4a9568656ed0a62643f54aaf09957f2"
+  }
+]

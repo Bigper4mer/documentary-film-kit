@@ -1,0 +1,81 @@
+{
+  "brand": "Northline",
+  "offer": "Fold-flat desk lamp",
+  "audience": "People who clear a small desk at the end of the workday",
+  "concern": "A desk lamp takes up room after the work is done.",
+  "cta": "See how it folds.",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "frames": 720,
+  "safe_zone": "organic",
+  "hold_from": 648,
+  "colors": {
+    "bg": "#F4F2EB",
+    "ink": "#172624",
+    "accent": "#16564A",
+    "muted": "#3F524E"
+  },
+  "claims": {
+    "hinge": {
+      "text": "The lamp folds flat.",
+      "source": "Fictional product premise for this smoke-test brief. Replace with an approved product spec or actual demonstration.",
+      "status": "illustrative"
+    }
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 84,
+      "headline": "Small desk.\nFull day.",
+      "detail": "A task lamp has to earn its space.",
+      "voice": "A small desk has to do more than one job.",
+      "visual": "An actual open lamp on a narrow desk, with a laptop filling the remaining space.",
+      "motion": "A low lateral camera move establishes the hinge and keeps the lamp head fixed near the gaze axis.",
+      "sound": "Soft power click on the light coming on.",
+      "handoff": "Match on the hinge center.",
+      "review": [0, 36, 78]
+    },
+    {
+      "id": "proof",
+      "start": 84,
+      "end": 264,
+      "headline": "Watch\nit fold.",
+      "detail": "One hinge changes the footprint.",
+      "voice": "When you're done, fold the lamp flat.",
+      "visual": "A close macro view of the real hinge and the fold against the base.",
+      "motion": "One continuous hinge rotation with a fingertip holding the actual grip point.",
+      "sound": "A single soft contact sound where the shade meets the base.",
+      "handoff": "Cut on the edge meeting the base.",
+      "claims": ["hinge"],
+      "review": [124, 202, 250]
+    },
+    {
+      "id": "payoff",
+      "start": 264,
+      "end": 564,
+      "headline": "Room to\nuse again.",
+      "detail": "Clear the corner when the work is done.",
+      "voice": "Slide it aside and use the desk for whatever comes next.",
+      "visual": "The folded unit slides beside a notebook. The same desk becomes available for another task.",
+      "motion": "Follow the folded silhouette a short distance. Hold on the cleared space.",
+      "sound": "Quiet surface pass. Let the music resolve toward the close.",
+      "handoff": "Use the edge of the notebook as the wipe into the lockup.",
+      "review": [302, 410, 542]
+    },
+    {
+      "id": "close",
+      "start": 564,
+      "end": 720,
+      "headline": "Northline.",
+      "detail": "See how it folds.",
+      "voice": "",
+      "visual": "Approved brand mark and CTA in a quiet field.",
+      "motion": "Settle the headline and hold from frame 648.",
+      "sound": "Resolve on a soft final tone.",
+      "handoff": "End cleanly.",
+      "review": [620, 648, 719]
+    }
+  ]
+}

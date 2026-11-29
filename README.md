@@ -2,7 +2,7 @@
 
 **A portable Codex skill by Ernest Bey and Unparalleled Source.** Bring a topic, an audience and the media you have. Work from the first storyboard to a checked film, a readable cover and a delivery record. Use your own visual identity or make the film unbranded.
 
-[Watch the sample](https://bigper4mer.github.io/documentary-film-kit/) · [Get the skill](https://github.com/Bigper4mer/documentary-film-kit/releases/tag/v1.0.0) · [Production specification](SPEC.md) · [Credits](documentary-film/CREDITS.md)
+[Watch the sample](https://bigper4mer.github.io/documentary-film-kit/) · [Get the skill](https://github.com/Bigper4mer/documentary-film-kit/releases/tag/v1.1.0) · [Production specification](SPEC.md) · [Credits](documentary-film/CREDITS.md)
 
 [![Reading the tide. An illustrated lighthouse and a setting sun above an engraved sea.](showcase/poster.jpg)](https://bigper4mer.github.io/documentary-film-kit/)
 
@@ -10,9 +10,13 @@
 
 Watch a tide rise four graduations on a harbor staff. At the final reading, the camera holds long enough to count them. The picture carries the explanation. Original synthesized music and surf accompany the cut. [Download the MP4](https://github.com/Bigper4mer/documentary-film-kit/releases/download/v1.0.0/reading-the-tide.mp4)
 
+## Inside the downloadable skill
+
+The [production library](documentary-film/library/README.md) ships in the ZIP. Open the [specialist catalog](documentary-film/library/specialists.md), [actual generation and score briefs](documentary-film/library/prompts/recorded.json), [refined prompts](documentary-film/library/prompts/refinements.md), [source plates](documentary-film/library/assets.json) and [editable templates](documentary-film/library/templates). The finished sample, captions and review plates also travel with the installation.
+
 ## Install and start a film
 
-1. Download [documentary-film.zip](https://github.com/Bigper4mer/documentary-film-kit/releases/download/v1.0.0/documentary-film.zip) and extract it.
+1. Download [documentary-film.zip](https://github.com/Bigper4mer/documentary-film-kit/releases/download/v1.1.0/documentary-film.zip) and extract it.
 2. Place the extracted `documentary-film` folder inside `~/.codex/skills/`, or the `skills` folder under your configured `CODEX_HOME`. Look for `skills/documentary-film/SKILL.md`. If an edition is already installed, compare the two folders before replacing it.
 3. Open a fresh Codex chat and supply your topic. Add a brand guide or reference images if you have them.
 

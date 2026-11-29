@@ -1,0 +1,2 @@
+version,zero_based_frame,fps,timecode,layer,observed_defect,fix_at_source,recheck_on_export,reviewer
+example,102,30,00:03.400,conveyor,Single blank transition frame,Replace with registered roller frame,Inspect frames 101 to 103 then play the cut,

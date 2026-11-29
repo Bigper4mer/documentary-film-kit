@@ -1,0 +1,17 @@
+{
+  "name": "gsap-launch-ad",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "vendor": "node vendor.mjs",
+    "lint": "hyperframes lint",
+    "check": "hyperframes check",
+    "snapshot": "hyperframes snapshot",
+    "render": "hyperframes render"
+  },
+  "dependencies": {
+    "@fontsource/inter": "5.2.8",
+    "gsap": "3.15.1",
+    "hyperframes": "0.9.97"
+  }
+}

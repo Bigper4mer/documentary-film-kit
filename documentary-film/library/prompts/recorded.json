@@ -1,0 +1,77 @@
+[
+  {
+    "id": "printer",
+    "provenance": "V002 original image call",
+    "text": "Create one landscape 16:9 premium editorial photograph for a strategic-sourcing documentary, high resolution, designed for gentle camera movement. A compact unbranded black thermal receipt printer on a pale neutral paper-covered tabletop, three-quarter view, left third. A long completely blank white receipt ribbon exits the correct printer slot and curls toward the lower right, physically plausible continuous paper. Top-left large soft light, crisp tactile paper edges, refined natural shadows, restrained grayscale with neutral warmth, photographic realism. Leave clear negative space in upper right for live typography added later. No lettering, logos, prices, digits, hands, screens, UI, border or collage frame. The comic subject is the absurd length of the paper; no comic faces or cartoon effects. This is one continuous full-frame photographic scene, not a contact sheet."
+  },
+  {
+    "id": "carton-office",
+    "provenance": "V002 original image call",
+    "text": "Create one landscape 16:9 premium editorial photograph for a strategic-sourcing comedy documentary. Eye-level wide shot of a small sophisticated office completely taken over by many plain unbranded cardboard shipping cartons, stacked in distinct depth layers from floor to above desk height, leaving one narrow clean central aisle from foreground to back. The desk and empty swivel chair are almost swallowed by boxes. A small blank desk nameplate remains visible on the front desk edge. No people. Actual cartons with believable folded construction and varied sizes; no visible print, labels, logos, Chinese writing or marks. Neutral gray office, window blinds, restrained desaturated cardboard brown, soft light upper left, rich contact shadows, clean photographic realism, natural perspective. Large foreground cartons at left and right provide occlusion layers for a character insert later. The center aisle must be genuinely open and legible. No typographic overlays, illustration, frame or panels."
+  },
+  {
+    "id": "anniversary",
+    "provenance": "V002 original image call",
+    "text": "Create one landscape 16:9 premium editorial still-life photograph for a dry-comedy strategic-sourcing documentary. A plush deep plum velvet cushion supports an old, completely blank ivory paper agreement, neatly folded with visible tactile paper fibers. Beside it is one small elegant vanilla celebration cake on a modest plate, with one unlit candle. Restrained luxurious but deliberately absurd supplier-anniversary tableau. The cushion and agreement occupy left-center and cake right-center; leave upper third as calm neutral gray negative space for live typography. Soft large light upper left, realistic velvet pile, beautiful material contrast, photographic depth and natural contact shadows, muted grayscale surroundings, one plum accent. No people, no hands, no printed words, no dates, digits, branding, rings or wedding couple. No collage border or panels. One continuous scene, not a layout."
+  },
+  {
+    "id": "packing-bench",
+    "provenance": "V003 original image call",
+    "text": "Use case: photorealistic-natural. Asset: one landscape 16:9 editorial photograph for a premium strategic-sourcing explainer. True overhead view of a real neutral gray packing bench, an open plain corrugated shipping carton on the left half, a small unbranded fragile product protected by fitted paper cushioning inside, a paper roll, unbranded tape dispenser and plain sample cartons in two sizes arranged with clear spacing. One pair of worker hands in neutral work sleeves gently checks the fit, anatomically natural. No face or extra people. Soft large upper-left light, tactile cardboard fibers and paper, restrained grayscale and muted kraft, one subtle plum accent on a small tool grip. Leave the rightmost third calm and almost empty for native requirement labels added later. Professional editorial photography, honest material detail, no cartoon box, no diagram, words, digits, measurements, logos, barcode, UI, frame or collage border. Keep the box opening, cushioning and correct hand contact clearly visible."
+  },
+  {
+    "id": "dream-paper",
+    "provenance": "V003 original image call",
+    "text": "Asset: one premium paper-collage transition plate for an editorial documentary. A single broad irregular oval of warm ivory uncoated paper, torn by hand with beautifully visible natural fibers and slight variations at the edges. Photorealistic paper material and very subtle surface grain, lit softly from upper left, mostly flat and blank so typography remains readable. Genuinely transparent alpha outside the sheet. The silhouette should feel like a piece of torn paper expanding into a daydream, NOT a cartoon scalloped cloud or speech bubble. Wide horizontal composition, isolated, entire edge visible with transparent breathing room, no cast shadow beyond a very soft contact fringe. No letters, numbers, print, symbols, tape, hands, faces or background."
+  },
+  {
+    "id": "printer-cutout",
+    "provenance": "V003 original image call",
+    "text": "Input image is a physical design and lighting reference. Create a clean isolated product asset of ONLY the same compact unbranded black thermal receipt printer, keeping its three-quarter angle, matte black material, paper slot, body proportions and soft upper-left light. Remove the entire long white receipt and the tabletop/background. The printer's outlet slot is clearly open but empty, ready for a separate animated receipt layer. Full printer silhouette including base, no crop. Genuinely transparent alpha background with only a subtle realistic base contact shadow. No paper, logos, lettering, UI, props, hands or surrounding environment. This is a matching compositing component, not a new printer design."
+  },
+  {
+    "id": "receipt-ribbon",
+    "provenance": "V003 original image call",
+    "text": "Input image is a paper material, camera perspective and lighting reference. Generate ONLY a long completely blank white thermal receipt ribbon as an isolated transparent compositing asset. Its upper-left start is a straight short edge the width of a receipt-printer slot, then a short descending section, then the paper flows diagonally toward lower right through two graceful physically plausible three-dimensional curls. Match the thin matte paper, soft upper-left lighting and three-quarter perspective of the supplied reference. Keep the complete continuous ribbon, all edges, subtle self-shading and curls visible. Genuinely transparent alpha outside the paper. No printer, tabletop, background, hands, text, digits, perforated coupon shapes, logos or separate objects. It must be one connected strip suitable for revealing along its length in GSAP."
+  },
+  {
+    "id": "terminal-plates",
+    "provenance": "V005 terminal generation call",
+    "text": "Create a film location photography contact sheet, portrait canvas ratio 16:27. EXACTLY THREE horizontal full-bleed widescreen 16:9 photographs stacked vertically, equal heights, edge to edge, no gutters or borders, no text. Same modest American parcel shipping terminal, dark teal steel girders, silver roller conveyor, kraft cartons with magenta tape, early amber morning sun. Premium shot on 35mm film restrained fine grain and natural light; realistic architecturally consistent. TOP PANEL: very low floor-level wide angle inside the terminal looking through open loading bay into sunrise, concrete floor fills lower half, yellow extension cord in near left foreground, bay opening centered, side walls of bay enclose composition. MIDDLE PANEL: directly vertical overhead fashion-editorial shot of silver parallel steel conveyor rollers running horizontally left to right across frame, each roller vertical, no cartons anywhere on belt (a carton will be composited), edge lines, polished worn metal, thin yellow rail, navy floor visible around edges. BOTTOM PANEL: wide landscape shot looking diagonally across a mezzanine in the SAME terminal into a deep busy packing hall, steel balcony rail and empty walkway at left foreground for placing an investigator in post, vanishing point mid-right, repeating overhead practical lights and layered distant loading doors, tiny cartons. No humans in foreground, no lettering, no collage texture or graphics. Treat the three frames as actual shots from a beautifully art-directed live-action movie."
+  },
+  {
+    "id": "matched-terminal",
+    "provenance": "V005 terminal generation call",
+    "text": "A cinematic location continuity sheet, square canvas exact 2 by 2 grid, zero gutters, four equal photographs. Film stills, morning light and deep teal steel columns in an American parcel terminal. Top LEFT: low angle view facing a completely OPEN loading door from inside a timber and teal steel dispatch bay. An isolated small kraft carton with dark magenta tape sits on concrete inside left foreground waiting; a delivery truck with its back facing camera already going away outside some distance. Top RIGHT: EXACT same camera and location next shift: large truck docked, van rear doors open, a worker seen from the rear is carrying a kraft carton with dark magenta tape over the threshold into the van. Top two frames MUST be matched. Bottom LEFT: high end documentary close-up of two human packer hands adjusting oversized box flaps around small dark item on packing-bench, overhead kraft paper in hard morning side light. Bottom RIGHT: overhead product photograph of a SINGLE closed kraft shipping carton, three-quarter top with just front and right shallow sidewalls visible, horizontal plum packing tape, small white shipping label with barcode. Isolated on featureless solid hot green chromakey background with NO shadow and no green on carton. Photo-real. No titles or captions."
+  },
+  {
+    "id": "prop-diptych",
+    "provenance": "V005 terminal generation call",
+    "text": "One square editorial prop photography diptych split straight down middle, TWO equal vertical panels, no borders. LEFT HALF: a single black grounded American appliance plug, two bright brass flat prongs pointing straight down with ground pin behind, plug head above prongs, black insulated cord emerges from top of head and curves to upper right then runs OUT the top edge. Large isolated object entirely on flat uniform bright chromakey green, no shadow or hand, product shot slightly from above and front, warm tungsten rim light. RIGHT HALF: warm morning photoreal dispatch desk beside steel framed window in teal-and-kraft parcel terminal, empty dark wood desktop front edge runs horizontally across lower third, cinematic shallow focus, practical sunlight on scratched desk, empty generous space for digitally composited thermal printer, no devices or paper or people, no text. No logos."
+  },
+  {
+    "id": "departure-key",
+    "provenance": "V009 matched truck generation script",
+    "text": " Native 16:9 wide cinematic photograph for a grounded procurement documentary. Exact hero object from the reference: shallow rigid rectangular matte kraft parcel, burgundy tape crossing the lid and down its front edge, single white rectangular shipping label. Warm morning light entering from screen left, cool green steel columns, concrete dock with a timber receiving bench; a plain off-white medium box truck, closed twin rear doors, black tyres. No graphic lettering or captions. Show entire parcel on the dock in left foreground at x=25%, base at 78% height and all corners comfortably inside frame. Closed box truck rear three-quarter view in middle distance at x=49%, pointing away toward the open driveway, two visible wheels grounded. Rightmost third in subdued architectural shadow; clear for editorial type. Lens height low, camera locked. No people."
+  },
+  {
+    "id": "receiving-key",
+    "provenance": "V009 matched truck generation script",
+    "text": " Native 16:9 wide cinematic photograph for a grounded procurement documentary. Exact hero object from the reference: shallow rigid rectangular matte kraft parcel, burgundy tape crossing the lid and down its front edge, single white rectangular shipping label. Warm morning light entering from screen left, cool green steel columns, concrete dock with a timber receiving bench; a plain off-white medium box truck, closed twin rear doors, black tyres. No graphic lettering or captions. Matched reverse from inside the SAME loading bay and same morning as the first photograph. Same exact truck backed to dock in mid-background, same parcel finishing delivery. Box and both bare anatomically correct hands centered around x=43% of frame and y=55%, lifting it one hand per side, 3 inches above the wooden receiving bench. Carton width less than 27% frame. Show entire carton, label, hands and forearms, worker in navy workshirt, cropped above neck. Wide native landscape, compose for a centered vertical crop that retains both hands, entire box, and surface. Show realistic weight."
+  },
+  {
+    "id": "departure-motion",
+    "provenance": "V009 matched truck generation script",
+    "text": "Five seconds, 16:9. Use the image as the exact first frame. Tripod locked to the dock. The truck alone pulls gradually forward away from the camera down the driveway; wheels roll on the concrete, rear doors remain firmly shut, suspension realistic. Stranded parcel stays absolutely immobile, fully visible, unchanged proportions, tape and label throughout. No dolly, zoom, type, transitions or added props."
+  },
+  {
+    "id": "receiving-motion",
+    "provenance": "V009 matched truck generation script",
+    "text": "Five seconds, 16:9. Locked off camera. In one continuous realistic controlled movement the worker lowers the parcel a few inches to the bench, settles its flat bottom on the wood, opens fingers, releases both sides, retracts both hands and arms out of view. Long final still hold on delivered package. Parcel geometry, burgundy tape and single white label remain fixed. Same truck and lighting. No sliding, zooms, lifting it back up, cuts, added type or props."
+  },
+  {
+    "id": "score-brief",
+    "provenance": "V006 score planning brief",
+    "text": "Understated investigative documentary score in a working parcel terminal. 92 BPM, dry brushed percussion, low felt piano, muted bass, subtle mechanical pulse. Curious and warm under a conversational male voice. Sparse midrange, room between beats, no vocals. Thin down to room tone for the missed truck; a small dry comic lift for the contract anniversary. Clean button ending with room for a breaker click."
+  }
+]

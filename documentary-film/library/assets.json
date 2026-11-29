@@ -1,0 +1,112 @@
+[
+  {
+    "asset": "printer",
+    "file": "assets/printer.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "source_sha256": "a9b25073d58b5926725aaf9fb93bfca13ac4cafc32d614478b1e4e0c15a63b43",
+    "prompt": "printer",
+    "origin": "Original generated plate; lossless WebP, source pixels verified."
+  },
+  {
+    "asset": "carton-office",
+    "file": "assets/carton-office.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "source_sha256": "9ce46c5583f437662ab9649455d990f47ac3c3c6121baa3ef6ddf6bef1205e78",
+    "prompt": "carton-office",
+    "origin": "Original generated plate; lossless WebP, source pixels verified."
+  },
+  {
+    "asset": "anniversary",
+    "file": "assets/anniversary.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "source_sha256": "3a0a5ec826acb77c95d37054798420632702b8a1dc1997cef307b46a0f76a0f7",
+    "prompt": "anniversary",
+    "origin": "Original generated plate; lossless WebP, source pixels verified."
+  },
+  {
+    "asset": "packing-bench",
+    "file": "assets/packing-bench.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "source_sha256": "51f83912fda86b6a894adf5e06597377a4708f45228eca194e68627bb9c4b037",
+    "prompt": "packing-bench",
+    "origin": "Original generated plate; lossless WebP, source pixels verified."
+  },
+  {
+    "asset": "dream-paper",
+    "file": "assets/dream-paper.webp",
+    "dimensions": [
+      1774,
+      887
+    ],
+    "source_sha256": "ffc73d8bae78cd55b62c9940913cff9852dbde0542699f3efe9595ed56ac90d7",
+    "prompt": "dream-paper",
+    "origin": "Original generated plate; lossless WebP, source pixels verified."
+  },
+  {
+    "asset": "printer-cutout",
+    "file": "assets/printer-cutout.webp",
+    "dimensions": [
+      1415,
+      1111
+    ],
+    "source_sha256": "8b6bab2d1697984160ea204dd61128c430f477a60a147bf50527b9b652594996",
+    "prompt": "printer-cutout",
+    "origin": "Original generated plate; lossless WebP, source pixels verified."
+  },
+  {
+    "asset": "receipt-ribbon",
+    "file": "assets/receipt-ribbon.webp",
+    "dimensions": [
+      2164,
+      727
+    ],
+    "source_sha256": "ddd20f6a265237707a1c652921413f942587ad67cc2e4193aeabf16327907c98",
+    "prompt": "receipt-ribbon",
+    "origin": "Original generated plate; lossless WebP, source pixels verified."
+  },
+  {
+    "asset": "terminal-plates",
+    "file": "assets/terminal-plates.webp",
+    "dimensions": [
+      965,
+      1629
+    ],
+    "source_sha256": "f6951ba7e466f68ab7beec7ccdf2143fae0676f5c9ebec6f6023c2df158382f7",
+    "prompt": "terminal-plates",
+    "origin": "Original generated plate; lossless WebP, source pixels verified."
+  },
+  {
+    "asset": "matched-terminal",
+    "file": "assets/matched-terminal.webp",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "source_sha256": "9412c32fe27ca5b4292865d48e8d01b9005f9542adff05bf183ad08e7185cba5",
+    "prompt": "matched-terminal",
+    "origin": "Original generated plate; lossless WebP, source pixels verified."
+  },
+  {
+    "asset": "prop-diptych",
+    "file": "assets/prop-diptych.webp",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "source_sha256": "feb65b9210e2dd0034a2fd6eca356d527cd85ac54a69acceceff006c55e1039d",
+    "prompt": "prop-diptych",
+    "origin": "Original generated plate; lossless WebP, source pixels verified."
+  }
+]

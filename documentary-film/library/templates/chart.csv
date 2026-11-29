@@ -1,0 +1,3 @@
+category,value,unit,series_status,source,spoken_trigger,reading_hold_frames,fps
+Example A,2,metres,illustrative,original field study,follow the waterline,48,24
+Example B,2.4,metres,illustrative,original field study,read across,72,24
